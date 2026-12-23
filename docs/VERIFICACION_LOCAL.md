@@ -7,13 +7,15 @@ Se ejecutaron localmente Maven 3.9.10 y Temurin 21.0.10 en macOS, con compilaci�
 | `mvn -o -B -Dtest='*Test' test` | [15 unitarias aprobadas](evidence/unit-tests.txt), incluidas cinco de CheckoutPolicy, cuatro de ProductSpec y seis de ProductIdentity |
 | `mvn -o -B -Dtest=LiveSuite -Dcucumber.execution.dry-run=true test` | [11 escenarios y 35 pasos](evidence/cucumber-dry-run.txt) vinculados. Los métodos Selenium no se ejecutaron. |
 
-La [bitácora pública](evidence/ejecuciones.md) presenta los resultados históricos por escenario y los cuatro fallos de F01. El dry-run más reciente no sustituye los reportes de navegador.
+La [bitácora pública](evidence/ejecuciones.md) presenta la regresión final de `@public` por escenario y los cuatro fallos de F01. El dry-run más reciente no sustituye los reportes de navegador.
 
 ## GitHub Actions
 
 La [ejecución 51394041048 de QA checks](https://github.com/Rudin45/liverpool-qa-automation/actions/runs/51394041048) finalizó con éxito para el [commit `b40278f`](https://github.com/Rudin45/liverpool-qa-automation/commit/b40278fe60fa91ce4f4b4c5f9806ae4aa3fde061) en el [repositorio público](https://github.com/Rudin45/liverpool-qa-automation). Esta revisión contiene 36 archivos versionados.
 
 El trabajo `verify` usó Ubuntu y Temurin 17. Pasaron las pruebas unitarias y el dry-run de Cucumber. GitHub Actions publicó el artefacto `offline-verification-not-live-results` con los resúmenes de Surefire y los reportes de Cucumber. La retención configurada es de siete días desde la ejecución.
+
+La segunda ejecución, [QA checks #2](https://github.com/Rudin45/liverpool-qa-automation/actions/runs/51395660769), finalizó con éxito para `8ecc593` (estado `completed`, conclusión `success`).
 
 La CI mantiene desactivados el acceso al sitio, la modificación de la bolsa y la navegación al checkout. **@F01 sigue pendiente de certificación integral.**
 

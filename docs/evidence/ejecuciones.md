@@ -1,19 +1,21 @@
 # Bitácora de navegador · 22 y 23 de diciembre de 2026
 
-Extracto revisado de Cucumber JSON y Surefire XML. Duración por caso de prueba en segundos, incluidos los hooks. Las filas públicas corresponden a la regresión aprobada y a la corrida conjunta de negativos y bordes. No se agregan los tiempos de las pruebas omitidas por filtro.
+**@public · 8ecc593** — 10/10 escenarios y 30/30 pasos aprobados, cero errores. Duración total de Maven de 2 min 27 s.
 
-| Caso | Objeto de prueba | Resultado | Segundos |
+Chrome visible. Surefire registró 146.089 s para la suite. Los tiempos por escenario incluyen los hooks. F01 quedó excluido por etiqueta.
+
+| Caso | Prueba | Resultado | Segundos |
 |---|---|---|---:|
-| F02.1 | Botas | Aprobado | 15.720 |
-| F02.2 | Mocasines | Aprobado | 14.163 |
-| F02.3 | Perfume | Aprobado | 14.072 |
-| F02.4 | Computadora Lenovo | Aprobado | 15.279 |
-| F02.5 | Pantalla Sony | Aprobado | 17.572 |
-| F02.6 | Consola Xbox | Aprobado | 13.091 |
-| N01 | Búsqueda sin coincidencia literal | Aprobado | 12.737 |
-| N02 | Bolsa inicial de invitado | Aprobado | 7.209 |
-| E01 | Mínimo de una unidad | Aprobado | 15.208 |
-| E02 | Cantidad 1 → 2 → 1 | Aprobado | 15.306 |
+| F02.1 | Botas | Aprobado | 16.946 |
+| F02.2 | Mocasines | Aprobado | 15.517 |
+| F02.3 | Perfume | Aprobado | 16.377 |
+| F02.4 | Computadora Lenovo | Aprobado | 14.275 |
+| F02.5 | Pantalla Sony | Aprobado | 15.32 |
+| F02.6 | Consola Xbox | Aprobado | 14.637 |
+| N01 | Búsqueda sin coincidencia literal | Aprobado | 10.645 |
+| N02 | Bolsa vacía de invitado | Aprobado | 11.368 |
+| E01 | Cantidad mínima | Aprobado | 15.623 |
+| E02 | Cantidad 1 → 2 → 1 | Aprobado | 15.061 |
 
 ## F01 · Pendiente de certificación integral
 

@@ -2,14 +2,15 @@
 
 Evaluación técnica de QA para buscar seis productos, validar una unidad de cada uno en la bolsa y comprobar su permanencia al entrar al checkout. El recorrido termina antes del pago.
 
-**Estado al 23 de diciembre de 2026.** Diez escenarios públicos aprobados en las ejecuciones registradas. **@F01 pendiente de certificación integral** tras cuatro intentos con error. El límite de OTP impide continuar la autenticación. La última estrategia de desplazamiento aún requiere validación real. La última consulta de bolsa no fue concluyente.
+**Estado al 23 de diciembre de 2026.** **@public · 8ecc593** — 10/10 escenarios y 30/30 pasos aprobados, cero errores. Duración total de Maven de 2 min 27 s. **@F01 pendiente de certificación integral** tras cuatro intentos con error. El límite de OTP impide continuar la autenticación. La última estrategia de desplazamiento aún requiere validación real. La última consulta de bolsa no fue concluyente.
 
 | Evidencia | Resultado | Alcance |
 |---|---|---|
 | [GitHub Actions · QA checks #51394041048](https://github.com/Rudin45/liverpool-qa-automation/actions/runs/51394041048) | Éxito en [`b40278f`](https://github.com/Rudin45/liverpool-qa-automation/commit/b40278fe60fa91ce4f4b4c5f9806ae4aa3fde061) | Unitarias, dry-run y publicación del artefacto en Java 17 |
+| [QA checks #2](https://github.com/Rudin45/liverpool-qa-automation/actions/runs/51395660769) | Éxito en `8ecc593` | Unitarias y dry-run con Java 17 |
 | [JUnit Jupiter](docs/evidence/unit-tests.txt) | 15/15 | Política de checkout, identidad y clasificación |
 | [Cucumber dry-run](docs/evidence/cucumber-dry-run.txt) | 11 escenarios, 35 pasos vinculados | Sin navegador |
-| [Ejecuciones reales](docs/evidence/ejecuciones.md) | 6 funcionales, 2 negativas y 2 de borde aprobadas | Histórico de Chrome visible, previo al último ajuste |
+| [Ejecuciones reales](docs/evidence/ejecuciones.md) | 6 funcionales, 2 negativas y 2 de borde aprobadas | Chrome visible en `8ecc593` |
 | @F01 | 0 de 4 intentos completados | Sin validación integral de los seis artículos |
 
 ## Arquitectura

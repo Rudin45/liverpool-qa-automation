@@ -8,7 +8,7 @@ Duración estimada de seis minutos con pausas breves. Las indicaciones en cursiv
 
 Hola. Voy a presentar la automatización de una compra en Liverpool hasta el paso previo al pago. El reto consiste en localizar seis productos, agregar una unidad de cada uno y comprobar que los mismos artículos llegan al checkout. Hay un límite claro para la prueba. En cuanto verificamos la pantalla de confirmación y los productos, termina el recorrido. No se envía ningún pedido.
 
-Hasta ahora pasaron los diez escenarios públicos. El escenario autenticado, F01, sigue pendiente de certificación. Voy a mostrar qué cubre cada resultado y cómo investigué los problemas encontrados al ejecutar la suite.
+La regresión final en Chrome completó los diez escenarios públicos y los treinta pasos sin errores en dos minutos y veintisiete segundos. El escenario autenticado, F01, sigue pendiente de certificación. Voy a mostrar qué cubre cada resultado y cómo investigué los problemas encontrados al ejecutar la suite.
 
 ## 0:45–1:35 · Arquitectura
 
@@ -54,6 +54,6 @@ En el tercero se confirmó una bota en la bolsa y el clic de los mocasines fue i
 
 *Mostrar automation.yml y cerrar con el estado de la matriz.*
 
-En la [ejecución del commit inicial](https://github.com/Rudin45/liverpool-qa-automation/actions/runs/51394041048), GitHub Actions completó las pruebas unitarias y el dry-run con Java 17 y publicó los reportes de ambas comprobaciones. El flujo se ejecutó sin acceder a Liverpool. Los reportes de las sesiones reales se conservan localmente y la entrega contiene extractos revisados.
+En la [ejecución del commit inicial](https://github.com/Rudin45/liverpool-qa-automation/actions/runs/51394041048), GitHub Actions completó las pruebas unitarias y el dry-run con Java 17 y publicó los reportes de ambas comprobaciones. La [segunda ejecución](https://github.com/Rudin45/liverpool-qa-automation/actions/runs/51395660769) también terminó con éxito. Ambas se realizaron sin acceder a Liverpool. Los reportes de las sesiones reales se conservan localmente y la entrega contiene extractos revisados.
 
 El límite de solicitudes de códigos de acceso obliga a pausar el flujo autenticado. Cuando se restablezca el acceso, el siguiente paso será confirmar que la bolsa esté vacía y verificar los seis artículos hasta el checkout. La certificación exige esa evidencia completa y detenerse antes de cualquier acción de pago. Gracias.

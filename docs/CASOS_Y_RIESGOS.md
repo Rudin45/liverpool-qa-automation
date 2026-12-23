@@ -9,12 +9,13 @@ Prioridad P0 = función esencial/riesgo de compra, P1 = funcional/riesgo alto, P
 | Unitarias | 15 aprobadas de 15 | [Surefire](evidence/unit-tests.txt) |
 | Dry-run | 11 escenarios, 35 pasos vinculados | [Cucumber](evidence/cucumber-dry-run.txt) |
 | CI · `b40278f` | Unitarias, dry-run y publicación del artefacto exitosos en Java 17 | [QA checks #51394041048](https://github.com/Rudin45/liverpool-qa-automation/actions/runs/51394041048) |
-| @F02 | 6 de 6 aprobados en navegador | [Histórico](evidence/ejecuciones.md) |
+| CI · `8ecc593` | Ejecución completada con éxito | [QA checks #2](https://github.com/Rudin45/liverpool-qa-automation/actions/runs/51395660769) |
+| @F02 | 6 de 6 aprobados en navegador | [Regresión final](evidence/ejecuciones.md) |
 | @negative | 2 de 2 aprobados en navegador | N01 y N02 |
 | @edge | 2 de 2 aprobados en navegador | E01 y E02 |
 | @F01 | Pendiente de certificación integral | Cuatro intentos con error, quinto en pausa por OTP |
 
-Los diez escenarios públicos aprobados corresponden a corridas anteriores al último ajuste. Los casos manuales y las guardas adicionales quedan fuera del conteo de once escenarios.
+**@public · 8ecc593** — 10/10 escenarios y 30/30 pasos aprobados, cero errores. Duración total de Maven de 2 min 27 s. Los casos manuales y las guardas adicionales quedan fuera del conteo de once escenarios.
 
 ## Casos trazables
 
