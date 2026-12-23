@@ -8,6 +8,7 @@ Prioridad P0 = función esencial/riesgo de compra, P1 = funcional/riesgo alto, P
 |---|---|---|
 | Unitarias | 15 aprobadas de 15 | [Surefire](evidence/unit-tests.txt) |
 | Dry-run | 11 escenarios, 35 pasos vinculados | [Cucumber](evidence/cucumber-dry-run.txt) |
+| CI · `b40278f` | Unitarias, dry-run y publicación del artefacto exitosos en Java 17 | [QA checks #51394041048](https://github.com/Rudin45/liverpool-qa-automation/actions/runs/51394041048) |
 | @F02 | 6 de 6 aprobados en navegador | [Histórico](evidence/ejecuciones.md) |
 | @negative | 2 de 2 aprobados en navegador | N01 y N02 |
 | @edge | 2 de 2 aprobados en navegador | E01 y E02 |

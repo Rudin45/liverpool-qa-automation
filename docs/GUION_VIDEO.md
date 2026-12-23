@@ -54,6 +54,6 @@ En el tercero se confirmó una bota en la bolsa y el clic de los mocasines fue i
 
 *Mostrar automation.yml y cerrar con el estado de la matriz.*
 
-GitHub Actions está configurado para ejecutar las unitarias y el dry-run con Java 17 sin acceder a Liverpool. La ejecución remota está pendiente. Los reportes completos se conservan localmente y la entrega contiene extractos revisados.
+En la [ejecución del commit inicial](https://github.com/Rudin45/liverpool-qa-automation/actions/runs/51394041048), GitHub Actions completó las pruebas unitarias y el dry-run con Java 17 y publicó los reportes de ambas comprobaciones. El flujo se ejecutó sin acceder a Liverpool. Los reportes de las sesiones reales se conservan localmente y la entrega contiene extractos revisados.
 
 El límite de solicitudes de códigos de acceso obliga a pausar el flujo autenticado. Cuando se restablezca el acceso, el siguiente paso será confirmar que la bolsa esté vacía y verificar los seis artículos hasta el checkout. La certificación exige esa evidencia completa y detenerse antes de cualquier acción de pago. Gracias.

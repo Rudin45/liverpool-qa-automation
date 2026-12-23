@@ -9,9 +9,16 @@ Se ejecutaron localmente Maven 3.9.10 y Temurin 21.0.10 en macOS, con compilaci�
 
 La [bitácora pública](evidence/ejecuciones.md) presenta los resultados históricos por escenario y los cuatro fallos de F01. El dry-run más reciente no sustituye los reportes de navegador.
 
+## GitHub Actions
+
+La [ejecución 51394041048 de QA checks](https://github.com/Rudin45/liverpool-qa-automation/actions/runs/51394041048) finalizó con éxito para el [commit `b40278f`](https://github.com/Rudin45/liverpool-qa-automation/commit/b40278fe60fa91ce4f4b4c5f9806ae4aa3fde061) en el [repositorio público](https://github.com/Rudin45/liverpool-qa-automation). Esta revisión contiene 36 archivos versionados.
+
+El trabajo `verify` usó Ubuntu y Temurin 17. Pasaron las pruebas unitarias y el dry-run de Cucumber. GitHub Actions publicó el artefacto `offline-verification-not-live-results` con los resúmenes de Surefire y los reportes de Cucumber. La retención configurada es de siete días desde la ejecución.
+
+La CI mantiene desactivados el acceso al sitio, la modificación de la bolsa y la navegación al checkout. **@F01 sigue pendiente de certificación integral.**
+
 ## Límites de la evidencia
 
-- GitHub Actions está configurado con JDK 17. Falta confirmar una corrida remota.
 - Se inspeccionó el checkout con una bota. Queda pendiente comprobar seis líneas simultáneas al llegar al destino.
 - El cuarto intento falló antes del clic. La comprobación posterior de bolsa no concluyó. El límite de OTP impide continuar.
 - La nueva estrategia de desplazamiento compiló y pasó la validación local. Falta probarla contra la interfaz. La batería de unitarias cubre el modelo y las protecciones, no el desplazamiento de Selenium.

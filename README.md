@@ -6,6 +6,7 @@ Evaluación técnica de QA para buscar seis productos, validar una unidad de cad
 
 | Evidencia | Resultado | Alcance |
 |---|---|---|
+| [GitHub Actions · QA checks #51394041048](https://github.com/Rudin45/liverpool-qa-automation/actions/runs/51394041048) | Éxito en [`b40278f`](https://github.com/Rudin45/liverpool-qa-automation/commit/b40278fe60fa91ce4f4b4c5f9806ae4aa3fde061) | Unitarias, dry-run y publicación del artefacto en Java 17 |
 | [JUnit Jupiter](docs/evidence/unit-tests.txt) | 15/15 | Política de checkout, identidad y clasificación |
 | [Cucumber dry-run](docs/evidence/cucumber-dry-run.txt) | 11 escenarios, 35 pasos vinculados | Sin navegador |
 | [Ejecuciones reales](docs/evidence/ejecuciones.md) | 6 funcionales, 2 negativas y 2 de borde aprobadas | Histórico de Chrome visible, previo al último ajuste |
@@ -94,6 +95,6 @@ Cucumber sobrescribe `target/cucumber.html`, `target/cucumber.json` y `target/cu
 dest=$(mktemp -d evidencias-locales.XXXXXX) && cp -R target/cucumber.* target/surefire-reports "$dest/"
 ```
 
-Los reportes originales pueden incluir rutas personales y detalles del navegador. Publica solo extractos revisados. [QA checks](.github/workflows/automation.yml) usa Temurin 17 en Ubuntu para unitarias y dry-run en push, pull request o ejecución manual. No requiere sesión ni abre Liverpool. El artefacto técnico se conserva siete días. La ejecución remota está pendiente.
+Los reportes originales pueden incluir rutas personales y detalles del navegador. Publica solo extractos revisados. [QA checks](.github/workflows/automation.yml) usa Temurin 17 en Ubuntu para unitarias y dry-run en push, pull request o ejecución manual. No requiere sesión ni abre Liverpool. El workflow conserva el artefacto técnico durante siete días. Consulta el [detalle de la ejecución verificada](docs/VERIFICACION_LOCAL.md#github-actions).
 
 [Casos y riesgos](docs/CASOS_Y_RIESGOS.md) · [Verificación](docs/VERIFICACION_LOCAL.md) · [Guion de video](docs/GUION_VIDEO.md) · [Entrega](docs/ENTREGA.md)
