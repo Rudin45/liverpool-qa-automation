@@ -1,0 +1,36 @@
+name: QA checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      RUN_LIVE: 'false'
+      ALLOW_CART_MUTATION: 'false'
+      ALLOW_CHECKOUT_NAVIGATION: 'false'
+      EVIDENCE_SCREENSHOTS: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+      - name: Compile and run unit tests (no website)
+        run: mvn -B -Dtest='*Test' test
+      - name: Validate all Cucumber step bindings (dry run, no website)
+        run: mvn -B -Dtest=LiveSuite -Dcucumber.execution.dry-run=true test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: offline-verification-not-live-results
+          path: |
+            target/surefire-reports/*.txt
+            target/cucumber.*
+          retention-days: 7
+          if-no-files-found: warn
